@@ -1,0 +1,176 @@
+{
+  "salt": "p9ja-wrapped-2026",
+  "hash_algorithm": "sha256",
+  "normalization": "digits_only_ng_0_to_234",
+  "matched_count": 32,
+  "total_saved_senders": 41,
+  "matched_contacts": {
+    "25 Pee5ive Graphics": [
+      "ba38f8a9f9c84d9727f1090cc79110eb85e5b85db363708883a75bfc49750d14"
+    ],
+    "Ada Ihueze Dev": [
+      "41d9ebae48fa0b8af9008c41c1113d2dc66462c7e5063abfa40e62853f9fd955"
+    ],
+    "ArchSaint Nexus": [
+      "19890c44b0108d3f1c17656607699c30782d50b4ee3a9a34fd62659230fbc41c"
+    ],
+    "Ayo Dev (etre)": [
+      "6ccea1c8675a421f1e2cb1a1d53cfe0d2e2b28e9d5886e3ddb205f2d1fe48709"
+    ],
+    "BOJ": [
+      "69a7e9ae24c5a806efb35714e8624168d31098527f3612141d9941c17b474797"
+    ],
+    "Ben YouTube Dev": [
+      "599af84c9cb1bbae76e1e21fab59e13a293acd20a0f16d19d7b05315b64cc5e8"
+    ],
+    "Chisom Python Dev": [
+      "d0d7344d36dbc21927bcd9a967f8fd31162578cb6a89244f5f61416e4910d7a4"
+    ],
+    "Chukwuebuka Micheal Dev": [
+      "4aa901752b7594dc4138560c79a6767c0e058b549c2d84b22bb26c5180fec751"
+    ],
+    "CryptoKëllz 🤪🤓😇 Dev": [
+      "060ff6cad8e80550161e1a3f99beb83482c2a7b02685da758e837db8e510406c"
+    ],
+    "Cu Pid (Darasimi) Dev": [
+      "c52e630504a002e43ed774694b02ebed083d97078fee98cbf0ff9ea903c9606a"
+    ],
+    "Dammy Bro Code Dev": [
+      "b8bb7cd4f6ea070d3d6db0e254b8a97e4d7fe0db99ab4bec7d8b5403e760d75d"
+    ],
+    "Francis Gemini Pro": [
+      "79082f8688f2f4c99cede5853344e4a40e644a73fade313dbd50fd9794a1d53f"
+    ],
+    "Joseph Ogun": [
+      "d15cd070290e7a403526d348f5217ed79bd29b1a53358df237bb85a501e90b6b"
+    ],
+    "KI Tunde": [
+      "e662b8381fe4f41eb0bf6827b677602ca0fe0f1f9c7854c82a2dd4c6a700c264"
+    ],
+    "Koko™ Dev": [
+      "0e8deb16d48bd604f5321901f465f19f685e314a2100efe8e22a834640b73dde"
+    ],
+    "Loulou Dev": [
+      "c9caf68c4272c7d8e33c516145fff5cebaf8bc5e48b5083a020ca729d5a8c0cb",
+      "f4e8dd50d8d7b4b32083f1fe9c0c76a0a252badb25c7e0290aa90f1317f52d84"
+    ],
+    "Mario Caleb Dev": [
+      "2d67dd4a3ca2d2e00606b06d8d1245df16a66d3daaf49f6ab25cefedb32417bb"
+    ],
+    "MaureenO Dev": [
+      "9284f9d6ac458d612c660bbdf9aa6297219e98e6bfdb2f2bbe12e923ac163339"
+    ],
+    "Mohammed Dev": [
+      "e4859542a1eaf012f25c83762804b7aa5e54f374dbb241f75d6f7030a6d60b73"
+    ],
+    "NewGenesis 😎": [
+      "0e7de753ce14b2f35d5a4ee3b87027b304fb56205e55a68fd19a794d4f124041"
+    ],
+    "OJOGU Dev": [
+      "096e04d9967de317ce08422f3eacdbc5bbeb64e833e9a1d3847fc6fb9a56259f"
+    ],
+    "Obi Madu": [
+      "fee184674af06e1729028674000b45204e19ec3d447eaae1ccf0cc23a292bfe2",
+      "af8dd1e2389819938f5cdebe71e32ce1f30f4c5d4f93b4856970c719f5a9653c"
+    ],
+    "Oto Dev": [
+      "9012abb6e0592f4cb7c94323052331368d255f7121d4d296be41f96e5ef34745"
+    ],
+    "Rejoice Dev": [
+      "87184f5a541c39e7d5e43bc7d8a83f36c3104cb1483726c5e008b591cd652056"
+    ],
+    "Russian Bear🇺🇸🇷🇺 Dev": [
+      "668acd3c488c68bb90f3dccae15ea0ac2ed94798efc4ff4570a8403eae34c954"
+    ],
+    "Safaya Ikechukwu Dev": [
+      "040a0b63c6b9b28e8bdecc020c8f5394e2a042613cf046b41baf34f672da86eb"
+    ],
+    "Saint Vandora": [
+      "80eb2534bb3aba3c083fed68cd1346e57343290abc6ec8a3494e4c5208ebd58a"
+    ],
+    "Samuel Tuoyo": [
+      "25e6315153f2b7fa72c0affca704a335d3ae119674517e68f2c1300c735901f8"
+    ],
+    "Shina Icoc": [
+      "44c81ccac03f7e0f153e8119517d49b9af3eecc2431dce0c648dca3c80be5ca1"
+    ],
+    "habeebbabasulaiman@gmail Dev": [
+      "62e742a7c56bb5e82341c841ebfd583f230cdd4a3346ee979923773ddd32f1b6"
+    ],
+    "macmkboy": [
+      "e8cea72e33b073541f8a8ee4f2a665c0593742c82fd49fe75630e4e4eff3dbc5"
+    ],
+    "tensor dev": [
+      "27f2d49b70fc6256ad1b3f3c5f21d2d92ed5a8cc7fdd65320e0f6655e21cabac"
+    ]
+  },
+  "hash_to_name": {
+    "040a0b63c6b9b28e8bdecc020c8f5394e2a042613cf046b41baf34f672da86eb": "Safaya Ikechukwu Dev",
+    "060ff6cad8e80550161e1a3f99beb83482c2a7b02685da758e837db8e510406c": "CryptoKëllz 🤪🤓😇 Dev",
+    "096e04d9967de317ce08422f3eacdbc5bbeb64e833e9a1d3847fc6fb9a56259f": "OJOGU Dev",
+    "0e7de753ce14b2f35d5a4ee3b87027b304fb56205e55a68fd19a794d4f124041": "NewGenesis 😎",
+    "0e8deb16d48bd604f5321901f465f19f685e314a2100efe8e22a834640b73dde": "Koko™ Dev",
+    "19890c44b0108d3f1c17656607699c30782d50b4ee3a9a34fd62659230fbc41c": "ArchSaint Nexus",
+    "25e6315153f2b7fa72c0affca704a335d3ae119674517e68f2c1300c735901f8": "Samuel Tuoyo",
+    "27f2d49b70fc6256ad1b3f3c5f21d2d92ed5a8cc7fdd65320e0f6655e21cabac": "tensor dev",
+    "2d67dd4a3ca2d2e00606b06d8d1245df16a66d3daaf49f6ab25cefedb32417bb": "Mario Caleb Dev",
+    "41d9ebae48fa0b8af9008c41c1113d2dc66462c7e5063abfa40e62853f9fd955": "Ada Ihueze Dev",
+    "44c81ccac03f7e0f153e8119517d49b9af3eecc2431dce0c648dca3c80be5ca1": "Shina Icoc",
+    "4aa901752b7594dc4138560c79a6767c0e058b549c2d84b22bb26c5180fec751": "Chukwuebuka Micheal Dev",
+    "599af84c9cb1bbae76e1e21fab59e13a293acd20a0f16d19d7b05315b64cc5e8": "Ben YouTube Dev",
+    "62e742a7c56bb5e82341c841ebfd583f230cdd4a3346ee979923773ddd32f1b6": "habeebbabasulaiman@gmail Dev",
+    "668acd3c488c68bb90f3dccae15ea0ac2ed94798efc4ff4570a8403eae34c954": "Russian Bear🇺🇸🇷🇺 Dev",
+    "69a7e9ae24c5a806efb35714e8624168d31098527f3612141d9941c17b474797": "BOJ",
+    "6ccea1c8675a421f1e2cb1a1d53cfe0d2e2b28e9d5886e3ddb205f2d1fe48709": "Ayo Dev (etre)",
+    "79082f8688f2f4c99cede5853344e4a40e644a73fade313dbd50fd9794a1d53f": "Francis Gemini Pro",
+    "80eb2534bb3aba3c083fed68cd1346e57343290abc6ec8a3494e4c5208ebd58a": "Saint Vandora",
+    "87184f5a541c39e7d5e43bc7d8a83f36c3104cb1483726c5e008b591cd652056": "Rejoice Dev",
+    "9012abb6e0592f4cb7c94323052331368d255f7121d4d296be41f96e5ef34745": "Oto Dev",
+    "9284f9d6ac458d612c660bbdf9aa6297219e98e6bfdb2f2bbe12e923ac163339": "MaureenO Dev",
+    "af8dd1e2389819938f5cdebe71e32ce1f30f4c5d4f93b4856970c719f5a9653c": "Obi Madu",
+    "b8bb7cd4f6ea070d3d6db0e254b8a97e4d7fe0db99ab4bec7d8b5403e760d75d": "Dammy Bro Code Dev",
+    "ba38f8a9f9c84d9727f1090cc79110eb85e5b85db363708883a75bfc49750d14": "25 Pee5ive Graphics",
+    "c52e630504a002e43ed774694b02ebed083d97078fee98cbf0ff9ea903c9606a": "Cu Pid (Darasimi) Dev",
+    "c9caf68c4272c7d8e33c516145fff5cebaf8bc5e48b5083a020ca729d5a8c0cb": "Loulou Dev",
+    "d0d7344d36dbc21927bcd9a967f8fd31162578cb6a89244f5f61416e4910d7a4": "Chisom Python Dev",
+    "d15cd070290e7a403526d348f5217ed79bd29b1a53358df237bb85a501e90b6b": "Joseph Ogun",
+    "e4859542a1eaf012f25c83762804b7aa5e54f374dbb241f75d6f7030a6d60b73": "Mohammed Dev",
+    "e662b8381fe4f41eb0bf6827b677602ca0fe0f1f9c7854c82a2dd4c6a700c264": "KI Tunde",
+    "e8cea72e33b073541f8a8ee4f2a665c0593742c82fd49fe75630e4e4eff3dbc5": "macmkboy",
+    "f4e8dd50d8d7b4b32083f1fe9c0c76a0a252badb25c7e0290aa90f1317f52d84": "Loulou Dev",
+    "fee184674af06e1729028674000b45204e19ec3d447eaae1ccf0cc23a292bfe2": "Obi Madu"
+  },
+  "unmatched_saved_senders": [
+    "@ezra.kwasi",
+    "@samuelagbenyo",
+    "Kolzsticks",
+    "Meta AI",
+    "Pidocyrus",
+    "Sixtus",
+    "Unknown",
+    "samuelonyioha542"
+  ],
+  "aliases": {
+    "Loulou 🙄 Python Nigeria": "Loulou Dev",
+    "Obi Dev": "Obi Madu",
+    "~Obi Madu": "Obi Madu"
+  },
+  "ignored_senders": [
+    "Meta AI",
+    "Unknown",
+    "My New Glo"
+  ],
+  "display_names": {
+    "NewGenesis 😎": "NewGenesis 😎",
+    "Chukwuebuka Micheal Dev": "Ebuka Gaus",
+    "Obi Madu": "Obi Madu",
+    "Ada Ihueze Dev": "Ada",
+    "Russian Bear🇺🇸🇷🇺 Dev": "Russian Bear🇺🇸🇷🇺",
+    "Cu Pid (Darasimi) Dev": "Cu Pid",
+    "tensor dev": "tensor",
+    "Ben YouTube Dev": "Ben",
+    "Loulou Dev": "LouLou",
+    "Koko™ Dev": "Koko™",
+    "macmkboy": "macmkboy"
+  }
+}

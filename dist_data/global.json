@@ -1,0 +1,692 @@
+{
+  "meta": {
+    "year": 2026,
+    "theme_title": "2026: Final Commits",
+    "salt": "p9ja-wrapped-2026",
+    "date_range": {
+      "start": "2026-01-01",
+      "end": "2026-12-05"
+    },
+    "community_size_approx": 900
+  },
+  "ch1_community": {
+    "total_messages": 53641,
+    "active_members": 450,
+    "active_days": 339,
+    "media_shared": 7664,
+    "links_shared": 1896,
+    "github_links": 115,
+    "edited_messages": 1048,
+    "peak_hour": 19,
+    "peak_hour_label": "7 PM",
+    "loudest_month": {
+      "month": "September",
+      "count": 8913
+    },
+    "loudest_day": {
+      "date": "2026-07-20",
+      "count": 2055
+    },
+    "messages_by_month": [
+      3703,
+      3315,
+      2936,
+      3707,
+      1432,
+      1748,
+      7076,
+      8238,
+      8913,
+      5471,
+      4907,
+      2195
+    ],
+    "messages_by_day": [
+      121,
+      178,
+      189,
+      69,
+      137,
+      151,
+      81,
+      215,
+      68,
+      38,
+      256,
+      112,
+      256,
+      621,
+      59,
+      16,
+      43,
+      44,
+      63,
+      19,
+      35,
+      234,
+      37,
+      19,
+      12,
+      11,
+      34,
+      159,
+      98,
+      191,
+      137,
+      206,
+      27,
+      100,
+      21,
+      72,
+      7,
+      39,
+      67,
+      151,
+      35,
+      84,
+      56,
+      18,
+      135,
+      116,
+      153,
+      403,
+      328,
+      393,
+      120,
+      51,
+      104,
+      39,
+      39,
+      90,
+      130,
+      177,
+      154,
+      56,
+      98,
+      28,
+      219,
+      192,
+      249,
+      267,
+      547,
+      166,
+      112,
+      37,
+      64,
+      88,
+      45,
+      129,
+      4,
+      20,
+      76,
+      41,
+      64,
+      20,
+      6,
+      10,
+      17,
+      19,
+      33,
+      130,
+      61,
+      40,
+      38,
+      60,
+      6,
+      75,
+      542,
+      56,
+      150,
+      97,
+      596,
+      280,
+      19,
+      218,
+      39,
+      164,
+      71,
+      111,
+      147,
+      246,
+      164,
+      31,
+      58,
+      117,
+      26,
+      22,
+      38,
+      63,
+      38,
+      45,
+      63,
+      178,
+      13,
+      34,
+      9,
+      100,
+      21,
+      145,
+      64,
+      51,
+      47,
+      114,
+      53,
+      65,
+      84,
+      2,
+      8,
+      40,
+      19,
+      49,
+      16,
+      163,
+      36,
+      78,
+      58,
+      46,
+      14,
+      2,
+      49,
+      13,
+      17,
+      54,
+      11,
+      1,
+      3,
+      32,
+      297,
+      20,
+      2,
+      23,
+      33,
+      7,
+      31,
+      76,
+      5,
+      10,
+      195,
+      24,
+      115,
+      37,
+      28,
+      66,
+      21,
+      27,
+      7,
+      28,
+      105,
+      118,
+      2,
+      221,
+      79,
+      38,
+      22,
+      62,
+      17,
+      36,
+      28,
+      159,
+      85,
+      244,
+      315,
+      152,
+      46,
+      100,
+      31,
+      150,
+      22,
+      152,
+      131,
+      108,
+      10,
+      30,
+      88,
+      44,
+      2055,
+      416,
+      268,
+      414,
+      151,
+      376,
+      56,
+      97,
+      619,
+      430,
+      159,
+      104,
+      239,
+      246,
+      264,
+      383,
+      233,
+      222,
+      297,
+      494,
+      604,
+      127,
+      100,
+      283,
+      109,
+      198,
+      264,
+      64,
+      377,
+      111,
+      195,
+      658,
+      641,
+      224,
+      210,
+      219,
+      122,
+      335,
+      259,
+      228,
+      81,
+      230,
+      221,
+      111,
+      616,
+      374,
+      42,
+      134,
+      76,
+      69,
+      89,
+      138,
+      213,
+      39,
+      296,
+      233,
+      403,
+      916,
+      181,
+      294,
+      447,
+      581,
+      612,
+      91,
+      1465,
+      158,
+      244,
+      324,
+      72,
+      55,
+      465,
+      106,
+      69,
+      184,
+      413,
+      111,
+      393,
+      226,
+      157,
+      361,
+      279,
+      85,
+      469,
+      409,
+      206,
+      151,
+      521,
+      385,
+      143,
+      70,
+      55,
+      55,
+      26,
+      79,
+      23,
+      21,
+      41,
+      40,
+      117,
+      44,
+      98,
+      60,
+      194,
+      55,
+      12,
+      77,
+      75,
+      46,
+      52,
+      111,
+      34,
+      130,
+      33,
+      68,
+      185,
+      156,
+      44,
+      259,
+      139,
+      48,
+      161,
+      312,
+      83,
+      269,
+      180,
+      21,
+      255,
+      615,
+      250,
+      179,
+      240,
+      105,
+      288,
+      480,
+      419,
+      864,
+      269,
+      391,
+      252,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "first_message_of_2026": {
+      "date": "2026-01-01",
+      "time": "00:01",
+      "sender": "LouLou",
+      "text": "I dropped the first message of the year 2024, 2025, and now 2026"
+    },
+    "group_name_history": [
+      {
+        "date": "2026-01-01",
+        "from": "Python 9ja v2026.0-beta 🎉",
+        "to": "Python 9ja General"
+      },
+      {
+        "date": "2026-12-01",
+        "from": "Python 9ja General",
+        "to": "2026 Final Commits"
+      }
+    ],
+    "explosions": [
+      {
+        "date": "2026-07-20",
+        "count": 2055,
+        "headline": "The Great Gifts & Money War",
+        "recap": "2,055 messages in one day (444 in a single hour at 8 PM) as 43 speakers went to war over men, women, and random gifts — featuring Maryclare's unforgettable arc & exit, while Ebuka calmly tried to debug someone's code mid-chaos."
+      },
+      {
+        "date": "2026-08-20",
+        "count": 1299,
+        "headline": "The Tony Elumelu & Corporate 'Sir' Saga",
+        "recap": "A 2-day, 1,299-message showdown over Nigerian honorifics vs. Western corporate policy — should you call your CEO by their first name or add 'Sir'?"
+      },
+      {
+        "date": "2026-01-14",
+        "count": 621,
+        "headline": "What Actually Counts as Your Tech Stack?",
+        "recap": "Our #1 join day of the year turned into a 621-message late-night audit dragging people for listing libraries and HTML/CSS as full stacks on their resumes."
+      }
+    ],
+    "cultural_dna": {
+      "ai_models": [
+        {
+          "name": "Claude",
+          "mentions": 493
+        },
+        {
+          "name": "ChatGPT / GPT",
+          "mentions": 232
+        },
+        {
+          "name": "Gemini",
+          "mentions": 158
+        },
+        {
+          "name": "DeepSeek",
+          "mentions": 126
+        },
+        {
+          "name": "Kimi",
+          "mentions": 69
+        },
+        {
+          "name": "Grok",
+          "mentions": 59
+        }
+      ],
+      "top_domains": [
+        {
+          "domain": "x.com",
+          "count": 558
+        },
+        {
+          "domain": "youtube.com",
+          "count": 226
+        },
+        {
+          "domain": "github.com",
+          "count": 113
+        },
+        {
+          "domain": "linkedin.com",
+          "count": 104
+        },
+        {
+          "domain": "share.google",
+          "count": 38
+        },
+        {
+          "domain": "forms.gle",
+          "count": 22
+        }
+      ],
+      "top_slang": [
+        {
+          "term": "na",
+          "count": 2065
+        },
+        {
+          "term": "dey",
+          "count": 1989
+        },
+        {
+          "term": "sha",
+          "count": 812
+        },
+        {
+          "term": "abeg",
+          "count": 515
+        },
+        {
+          "term": "una",
+          "count": 456
+        },
+        {
+          "term": "boss",
+          "count": 424
+        },
+        {
+          "term": "omo",
+          "count": 409
+        },
+        {
+          "term": "sef",
+          "count": 334
+        },
+        {
+          "term": "wetin",
+          "count": 303
+        },
+        {
+          "term": "abi",
+          "count": 263
+        }
+      ],
+      "top_emojis": [
+        {
+          "emoji": "😂",
+          "count": 4056
+        },
+        {
+          "emoji": "😭",
+          "count": 1159
+        },
+        {
+          "emoji": "🤣",
+          "count": 901
+        },
+        {
+          "emoji": "😎",
+          "count": 333
+        },
+        {
+          "emoji": "🙏",
+          "count": 327
+        },
+        {
+          "emoji": "🌚",
+          "count": 321
+        },
+        {
+          "emoji": "👀",
+          "count": 255
+        },
+        {
+          "emoji": "😅",
+          "count": 234
+        }
+      ]
+    }
+  },
+  "ch3_hall_of_fame": [
+    {
+      "award": "Longest Daily Streak",
+      "winner": "NewGenesis 😎",
+      "stat": "70 consecutive days",
+      "blurb": "Showed up 70 days straight without missing a beat."
+    },
+    {
+      "award": "Most Consistent Presence",
+      "winner": "Ada",
+      "stat": "288 / 339 days active",
+      "blurb": "Basically owns the keys to the group chat."
+    },
+    {
+      "award": "The Link & Repo Plug",
+      "winner": "Ebuka Gaus",
+      "stat": "590 links (27 GitHub)",
+      "blurb": "Kept the entire community fed with tools, threads, and repos."
+    },
+    {
+      "award": "The Thinkpiece Author",
+      "winner": "Koko™",
+      "stat": "84.5 words / message",
+      "blurb": "Never sends 'ok' when a full structured breakdown is possible."
+    },
+    {
+      "award": "Earliest Bird",
+      "winner": "Russian Bear🇺🇸🇷🇺",
+      "stat": "19.8% before 9 AM",
+      "blurb": "Dropped 580 morning messages while everyone else was still booting up."
+    }
+  ],
+  "ch3_top10": [
+    {
+      "rank": 1,
+      "display_name": "NewGenesis 😎",
+      "archetype": "The Community Pillar",
+      "messages": 7621,
+      "pct_of_top": 100.0
+    },
+    {
+      "rank": 2,
+      "display_name": "Ebuka Gaus",
+      "archetype": "The Community Pillar",
+      "messages": 6351,
+      "pct_of_top": 83.3
+    },
+    {
+      "rank": 3,
+      "display_name": "Obi Madu",
+      "archetype": "The Community Pillar",
+      "messages": 6139,
+      "pct_of_top": 80.6
+    },
+    {
+      "rank": 4,
+      "display_name": "Ada",
+      "archetype": "The Community Pillar",
+      "messages": 3381,
+      "pct_of_top": 44.4
+    },
+    {
+      "rank": 5,
+      "display_name": "Russian Bear🇺🇸🇷🇺",
+      "archetype": "The Morning Standup",
+      "messages": 2923,
+      "pct_of_top": 38.4
+    },
+    {
+      "rank": 6,
+      "display_name": "Cu Pid",
+      "archetype": "The Link Plug",
+      "messages": 2729,
+      "pct_of_top": 35.8
+    },
+    {
+      "rank": 7,
+      "display_name": "tensor",
+      "archetype": "The Quiet Contributor",
+      "messages": 2034,
+      "pct_of_top": 26.7
+    },
+    {
+      "rank": 8,
+      "display_name": "Ben",
+      "archetype": "The Quiet Contributor",
+      "messages": 1402,
+      "pct_of_top": 18.4
+    },
+    {
+      "rank": 9,
+      "display_name": "LouLou",
+      "archetype": "The Necromancer",
+      "messages": 1384,
+      "pct_of_top": 18.2
+    },
+    {
+      "rank": 10,
+      "display_name": "macmkboy",
+      "archetype": "The Link Plug",
+      "messages": 1383,
+      "pct_of_top": 18.1
+    }
+  ],
+  "lurker_fallback": {
+    "archetype": "The Silent Observer",
+    "tagline": "You watched 53,641 messages fly by without typing a single one. Elite lurker discipline.",
+    "reasons": [
+      "0 messages sent in 2026 — pure read-only mode",
+      "Still survived July 20 and the Corporate 'Sir' saga unscathed"
+    ]
+  }
+}

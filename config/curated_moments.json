@@ -1,0 +1,1170 @@
+{
+  "NewGenesis 😎": [
+    {
+      "type": "insight",
+      "date": "2026-05-16",
+      "label": "Python9ja x MongoDB",
+      "text": "Hey everyone 🤗 Python9ja is collaborating with the Lagos MongoDB User Group for an exciting virtual session on: AI Agents with MongoDB: Build, Learn & Earn a Skill Badge 📅 Date: May 16, 2026 ⏰ Time: 11:00 AM – 12:30 PM (WAT)",
+      "url": null
+    },
+    {
+      "type": "insight",
+      "date": "2026-09-13",
+      "label": "AI vs AI Lore",
+      "text": "Sometimes it suggests something to me as a solution to a bug. Sounds cool and correct. Then I carry its proposition to Claude. Claude finds the flaws and suggests a far superior fix than agy could dream of. I send that proposition back to AGY. And it starts to hype Claude 😂",
+      "url": null
+    }
+  ],
+  "Chukwuebuka Micheal Dev": [
+    {
+      "type": "project",
+      "date": "2026-10-10",
+      "label": "Open-Source PR",
+      "text": "https://github.com/addyosmani/agent-skills/pull/643 Deepseek was used for this task",
+      "url": "https://github.com/addyosmani/agent-skills/pull/643"
+    },
+    {
+      "type": "insight",
+      "date": "2026-07-25",
+      "label": "Multi-Agent Workflow",
+      "text": "A sub agent that handles the dev server, another agent for tests, another for reviewing slops (ponytail skill), another for PR... Then there is a master agent which these multiple sub agents report to before I approve they are done",
+      "url": null
+    },
+    {
+      "type": "quote",
+      "date": "2026-04-03",
+      "label": "Touch Grass Take",
+      "text": "Meta tracks, Google tracks, Android tracks, even your ISP is tracking If you don't want your data to be tracked....leave the internet, touch grass",
+      "url": null
+    }
+  ],
+  "Obi Madu": [
+    {
+      "type": "insight",
+      "date": "2026-07-25",
+      "label": "Agent Architecture Take",
+      "text": "how do you use sub agents to manage dev servers??? Dev servers are living, you're meant to deploy sub agents to go do stuff for you, then they come back with answers. They're not meant to be your primary interface.",
+      "url": null
+    },
+    {
+      "type": "insight",
+      "date": "2026-04-07",
+      "label": "Career Reality Check",
+      "text": "If you were good before AI, chances are you still are. If you were medium level before AI and you didn't get into AI early everywhere actually go cold for you now. Unless you know people",
+      "url": null
+    },
+    {
+      "type": "quote",
+      "date": "2026-08-17",
+      "label": "Hustle Culture Parody",
+      "text": "Iffa make $5 I'll make a YouTube video on how I built a 100k per month business with Hermes from my phone sitting on my couch, and sell access to that secret knowledge too...",
+      "url": null
+    }
+  ],
+  "Ada Ihueze Dev": [
+    {
+      "type": "project",
+      "date": "2026-08-17",
+      "label": "Agent Isolation Study",
+      "text": "I’m working on a research measuring isolation boundaries for autonomous agents. To make this worth my while, I want to build a simple site where users can ask any question they have and get answers - like a customer care kind of agent.",
+      "url": null
+    },
+    {
+      "type": "insight",
+      "date": "2026-07-08",
+      "label": "Local GPU Moat",
+      "text": "Okay. So moat means advantage and mine: I have the server and GPUs, I’m not using AWS and the likes I have the local models stored in my own storage space as using local models is my business model",
+      "url": null
+    },
+    {
+      "type": "insight",
+      "date": "2026-04-07",
+      "label": "24/7 Local Training",
+      "text": "I dey use am run model, train model, run agents 24/7. Battery dey last but I never check how long since e dey always dey plugged in due to amount of work, e no dey quick hot but the fan noise dey noticeable especially if an agent dey run or model dey train. Na Alienware",
+      "url": null
+    }
+  ],
+  "Russian Bear🇺🇸🇷🇺 Dev": [
+    {
+      "type": "project",
+      "date": "2026-11-24",
+      "label": "Blockchain & Licensing",
+      "text": "A friend said I choose between cayman island and Seychelles because of the blockchain I built Currently I wan get stablecoin license.",
+      "url": null
+    },
+    {
+      "type": "insight",
+      "date": "2026-10-15",
+      "label": "AI Audit & Fuzz Prompt",
+      "text": "After writing the full engineering prompt to follow , I then tell Claude to do assume 30+ years as a software engineer, do unit testing , and code coverage , then audit and fuzz to discover loopholes and co.",
+      "url": null
+    },
+    {
+      "type": "quote",
+      "date": "2026-06-29",
+      "label": "Train With Claude?",
+      "text": "na em this senior man for my team come day talk say he wan day use claude train model. This man fit no serious for e life at all.",
+      "url": null
+    }
+  ],
+  "Cu Pid (Darasimi) Dev": [
+    {
+      "type": "quote",
+      "date": "2026-01-14",
+      "label": "Every Python Library Ever",
+      "text": "bro I write python my stack is Numpy, Pandas, Django, FastAPI, SQLAlchemy, Django REST Framework (DRF), Celery, Playwright, Beautiful Soup, Flask, Pyramid, Falcon, Sanic, Starlette, Tornado, Quart, Bottle, Hug...",
+      "url": null
+    },
+    {
+      "type": "insight",
+      "date": "2026-01-14",
+      "label": "Tech Stack Definition",
+      "text": "you don't go around saying my tech stack is python , Java , JS when they ask you of tech stack you list the things you use in building a project which include HTML, CSS, Python and whatever framework is in its eco-system",
+      "url": null
+    }
+  ],
+  "tensor dev": [
+    {
+      "type": "insight",
+      "date": "2026-04-03",
+      "label": "Harness Over Model",
+      "text": "Sometimes it's nerfed And also, the quality of a model's outputs depends largely on the harness, not the actual model itself By harness I mean the agentic framework set up to guide the model(Claude code, Hermes agent, opencode, Codex, etc)",
+      "url": null
+    },
+    {
+      "type": "insight",
+      "date": "2026-04-03",
+      "label": "Vertical AI Integration",
+      "text": "Claude is even a model And Claude code probably works that well cus it's built specifically for Claude, not arbitrary models (like how Apple software is optimized only for Apple hardware)",
+      "url": null
+    },
+    {
+      "type": "insight",
+      "date": "2026-11-14",
+      "label": "Pre-LLM Classification",
+      "text": "Yes, you have to classify the document/file on parsing, before it reaches the Llm (cc. Anthropic's safety filters) Options - decision models like Jev - an Llm router - an actual content text classification model (bert and all) - text matching won't fit",
+      "url": null
+    }
+  ],
+  "Ben YouTube Dev": [
+    {
+      "type": "quote",
+      "date": "2026-10-07",
+      "label": "Claude vs GPT Roast",
+      "text": "I don't code much now, but when chatting with Claude and GPT, Claude tends to just give me straightforward and short answers, pretty concise... GPT go just dey talk like they trained it on LinkedIn conversations",
+      "url": null
+    },
+    {
+      "type": "insight",
+      "date": "2026-08-15",
+      "label": "AI/ML Barrier Truth",
+      "text": "if you have working experience, then you could give it a shot, but if you dont, nobody tells anyone that AI/ML has a high barrier to entry, they'd just open their mouth and say learn python and start applying",
+      "url": null
+    },
+    {
+      "type": "quote",
+      "date": "2026-11-30",
+      "label": "$100k Room Challenge",
+      "text": "I go do \"Didn't leave my room till I made a $100k\" challenge",
+      "url": null
+    }
+  ],
+  "Loulou Dev": [
+    {
+      "type": "project",
+      "date": "2026-10-31",
+      "label": "Py9ja Dev Survey 2026",
+      "text": "The Python9ja Developer Survey 2026 is finally here! This is our first edition, and we're glad to share what we've been able to gather from the community.",
+      "url": "https://py9ja.vercel.app/survey/2026"
+    },
+    {
+      "type": "project",
+      "date": "2026-03-12",
+      "label": "Building Python 9ja Hub",
+      "text": "We're building the official Python Nigeria community platform and we need developers to join the team! 🇳🇬 ✅ Developer profiles & talent directory ✅ Jobs board for Python roles in Nigeria ✅ Community discussions & resources ✅ Events hub",
+      "url": null
+    },
+    {
+      "type": "project",
+      "date": "2026-04-01",
+      "label": "Py9ja Channel Launch",
+      "text": "*Big news, Python 9ja fam!* We've just launched our official *Python 9ja WhatsApp Channel* — and we'd love for you to be one of the first to join!",
+      "url": "https://whatsapp.com/channel/0029VbClVU4JUM2TDPGmVX2O"
+    }
+  ],
+  "macmkboy": [
+    {
+      "type": "project",
+      "date": "2026-12-02",
+      "label": "Shipped RikkaHub Agent",
+      "text": "https://github.com/pyth0nkod3r/rikkahub-agent Check in actions for my latest build",
+      "url": "https://github.com/pyth0nkod3r/rikkahub-agent"
+    },
+    {
+      "type": "project",
+      "date": "2026-09-20",
+      "label": "Multi-Agent Architecture",
+      "text": "I built a multi-agent system and I'm looking for models to use for my sub-agents. I have sub-agents for planning, q-a, research, design, coding",
+      "url": null
+    },
+    {
+      "type": "insight",
+      "date": "2026-11-07",
+      "label": "Claude Code Secrets PSA",
+      "text": "When users select “Yes, and don’t ask again,” Anthropic’s Claude Code can save the full approved command (including passwords and API keys) in .claude/settings.local.json.",
+      "url": null
+    }
+  ],
+  "habeebbabasulaiman@gmail Dev": [
+    {
+      "type": "project",
+      "date": "2026-01-04",
+      "label": "Nigerian Tax AI Bot",
+      "text": "Guys and ladies, i created an ai assistant to help you with tax calculations and info on the new Nigerian Tax law. It on WhatsApp and Telegram, if you haven't please give it a go and let me know if you run into any errors 👍",
+      "url": null
+    },
+    {
+      "type": "insight",
+      "date": "2026-03-13",
+      "label": "AWS-to-Azure DR Migration",
+      "text": "I just spent the last week building a complete Disaster Recovery (DR) environment on Azure mirroring an AWS setup, entirely in Terraform. Coming from an AWS background, the mental shift was wild.",
+      "url": null
+    },
+    {
+      "type": "quote",
+      "date": "2026-01-06",
+      "label": "Surplus Event Food Lore",
+      "text": "I don dey eye Unilorin auditorium already, and anytime PHD students wan do thesis. I need to be so active in academic event ooo mosho (free event food) dey always surplus 😩😁😁",
+      "url": null
+    }
+  ],
+  "1dcbdcad0f49b3d89741cb9e21136440c9408d4aaca5d6467fc0ec4df83cbfc3": [
+    {
+      "type": "insight",
+      "date": "2026-08-28",
+      "label": "Use Postgres For Everything",
+      "text": "yh thats the thing, i think just pick one struggle abeg😂, struggle to find db url to use in prod, struggle to find redis url, struggle to find rabbitmq url use pg face one struggle, tackle eveything with pg",
+      "url": null
+    },
+    {
+      "type": "insight",
+      "date": "2026-08-08",
+      "label": "Jenkins Reality Check",
+      "text": "Jenkins is just older than github actions thats why most enterprise level apps run on Jenkins cuz it existed way before github. Jenkins is not specifically for *enterprise level app*",
+      "url": null
+    }
+  ],
+  "0cbea267051c568eb3b080aef6e42b10fcacef9f77846d7ec7a42da794c88f18": [
+    {
+      "type": "quote",
+      "date": "2026-01-14",
+      "label": "Coding With Pen Lore",
+      "text": "Please in the Regression analysis and model building ( do we actually build the models or we will write the code with pen in this Nigerian university 😞)",
+      "url": null
+    },
+    {
+      "type": "quote",
+      "date": "2026-06-12",
+      "label": "Late-Night Shower Thought",
+      "text": "Sometimes I think what if Elon's wealth isn't his, like he's been funded by people just so they can stay hidden",
+      "url": null
+    }
+  ],
+  "7a380f964edc47990b5ac60fe1d8fe5030c5393a752749910bf00b4ca54099f8": [],
+  "70d3838e15af2799322ad1072f1cbeba9c25a0868de2e17337b65067fd7df945": [
+    {
+      "type": "project",
+      "date": "2026-01-29",
+      "label": "Built MapRadar Library",
+      "text": "I created a library that takes a location (full address or coordinates) and returns info about nearby amenities (e.g. schools, markets, banks, gas stations) using google maps api.",
+      "url": "https://github.com/iamprecieee/mapradar"
+    },
+    {
+      "type": "project",
+      "date": "2026-01-24",
+      "label": "Shipped EnvCipher Tool",
+      "text": "For my fellow vibe coders🙌🏼 https://github.com/iamprecieee/envcipher",
+      "url": "https://github.com/iamprecieee/envcipher"
+    },
+    {
+      "type": "insight",
+      "date": "2026-11-06",
+      "label": "NYSC Parade Hotfix",
+      "text": "Prolly related...I fixed a malware exploit on a repo from my phone using antigravity during parade in camp. That's one time I really appreciated AI bruh🥹",
+      "url": null
+    }
+  ],
+  "0fd56445f2852cb993617189a24004502a0e8a53d7bbb3614b99aea673d43437": [
+    {
+      "type": "insight",
+      "date": "2026-01-14",
+      "label": "Stack Definition Take",
+      "text": "stack is actually your language of proficiency, for instance, what is your stack, you can say Python, then the next thing is now what you are using it for whether GUI or Web or data science or AI, etc",
+      "url": null
+    },
+    {
+      "type": "insight",
+      "date": "2026-11-08",
+      "label": "Math Matters in ML",
+      "text": "Nobody is saying you should know Math concepts for frontend or backend or mobile but for ML and co, irrespective of the age, if someone should render it useless, that is very disappointing",
+      "url": null
+    },
+    {
+      "type": "quote",
+      "date": "2026-01-14",
+      "label": "Not Your Tech Stack",
+      "text": "Your stack is not Numpy. Pandas, DRF, celery, so many things here are not stacks",
+      "url": null
+    }
+  ],
+  "dafba3030dce34b6a92a9c7b34f28a5a4c606b7e30f03b33fca8d1eb032a2a44": [],
+  "a9ef589523b76f898069cc9cd98edbfd975a5b1bc6748680f336a3fbc971e45b": [
+    {
+      "type": "project",
+      "date": "2026-04-20",
+      "label": "Shipped SyncVita AI",
+      "text": "Excited to finally share what I've been working on! 🚀💻 I built SyncVita, an AI tool that helps you update and generate a new CV based on the specific job you're applying for.",
+      "url": "https://syncvita.netlify.app"
+    },
+    {
+      "type": "insight",
+      "date": "2026-10-15",
+      "label": "AI & Startup Hiring",
+      "text": "at startup level when the startup founder is saving and maximizing scarce resources, he/she can use AI to scale to a certain level. The moment that startup crosses a certain threshold, he will employ back.",
+      "url": null
+    },
+    {
+      "type": "quote",
+      "date": "2026-09-03",
+      "label": "Conspire To Perspire",
+      "text": "You and me we go dey debug, configure, conspire to perspire, yet .. hmmm Those guys are using no code tools and at the end of the month salary do drop ...",
+      "url": null
+    }
+  ],
+  "Ayo Dev (etre)": [
+    {
+      "type": "project",
+      "date": "2026-10-08",
+      "label": "Built Anambra Live 3D",
+      "text": "I built Awka Live — a free 3D browser game where you live your real Anambra life online. Create your character, move into Awka, drive kekes, learn a trade, earn and spend in-game coins, furnish your home",
+      "url": "https://anambralive.com/"
+    },
+    {
+      "type": "quote",
+      "date": "2026-10-21",
+      "label": "AI vs AI Negotiation",
+      "text": "Person wan give me equity for her company she dey use ai they send contract I dey use ai reply. At the point na ai they negotiate contract because wetin be this😂😂😂",
+      "url": null
+    }
+  ],
+  "9c0e6180949cd32dfd8772f28d71e019f3e58792a543c5a9821137aacae77c3a": [],
+  "OJOGU Dev": [
+    {
+      "type": "project",
+      "date": "2026-03-01",
+      "label": "Incremental Sync Guide",
+      "text": "During the week, I was working on a syncing system from a social media API and went down a rabbit hole on incremental sync patterns. Here's what I learnt;",
+      "url": "https://medium.com/@nkangprecious26/incremental-sync-frontsync-backfill-24529c575854"
+    },
+    {
+      "type": "insight",
+      "date": "2026-09-28",
+      "label": "AI & Dev Friendships",
+      "text": "AI really disrupted a lot of unconventional things. We focus more on the technical changes and all, but things as simple as networking. I could litrally dm you to fix a bug and we'd become best buddies from there, but that can't happen anymore.",
+      "url": null
+    },
+    {
+      "type": "quote",
+      "date": "2026-01-14",
+      "label": "Python With Curly Braces",
+      "text": "Vibes and inshallah 😂 I think that was the crazy part of it sha. You could literally write anything, let it just be code that looks pleasent to the eyes😂 I remember for a js course, I wrote Python with curly braces; still get A🙂‍↔️",
+      "url": null
+    }
+  ],
+  "0f17db1830e62f951751a73d1171a58b297f4ab1aac2877cff2ca2a98a3b07fb": [
+    {
+      "type": "insight",
+      "date": "2026-02-19",
+      "label": "Sleepy Migration Horror",
+      "text": "if you like no take this thing seriously. I have once because of sleepy eyes put a migration table in the .down.sql migration file instead of in the .up.sql file. misplaced an entire controller with another package",
+      "url": null
+    }
+  ],
+  "5182bef0e2c49820cfc4557f39c5ab0a5eedd5861ff1a476302a068dd785b096": [
+    {
+      "type": "project",
+      "date": "2026-06-18",
+      "label": "Native Language AI Safety",
+      "text": "This should work. I'm working on a little project and I want to test how good todays model are in refusing to carryout malicious task but this time the prompt is in Nigeria native language(e,g Igbo or Hausa)...",
+      "url": null
+    },
+    {
+      "type": "insight",
+      "date": "2026-06-02",
+      "label": "Career Transition Wisdom",
+      "text": "I have always worked as a python backend dev, last month I move to a new role in data analytics. Within the week I usually dedicate a few hours to work on small project that has to do with programming.",
+      "url": null
+    },
+    {
+      "type": "quote",
+      "date": "2026-01-06",
+      "label": "Rice O' Meter Idea",
+      "text": "Project idea: Rice O' meter - an app that checks your proximity to wedding venues. I know my uni students and brokies will patronize my app 😎",
+      "url": null
+    }
+  ],
+  "Mario Caleb Dev": [
+    {
+      "type": "insight",
+      "date": "2026-04-16",
+      "label": "AI Race Hot Take",
+      "text": "Well I think they need to get their hands on many stuff ( it's a race of dominance ) Besides there is a belief that if your model is super good on code, you can get away with many stuff on the fly. They need to settle compute cost 🤧",
+      "url": null
+    },
+    {
+      "type": "insight",
+      "date": "2026-04-10",
+      "label": "Peak Dev Lore",
+      "text": "Well Gemini can(super good with frontend, but you gats dey cautious) You have generous limits to Claude, Gemini and codex 🙃 ( depending on the complexity) Your grandmother's email will be useful 🐱",
+      "url": null
+    },
+    {
+      "type": "quote",
+      "date": "2026-03-06",
+      "label": "Humble Dev Banter",
+      "text": "Abeg oh I still be newbie, me na just script kiddie oh",
+      "url": null
+    }
+  ],
+  "1a71face2752af3aa3d025a0d52b38ddc528ef454b62a66ccac8e3554cbab643": [
+    {
+      "type": "project",
+      "date": "2026-02-09",
+      "label": "Shipped Postra Blog",
+      "text": "I created a basic blog platform like that of medium, but very basic functionality, I'd like you all to test and give feedback, thank you in advance. Stack: Frontend: JavaScript, nextjs Backend: Java, spring boot.",
+      "url": "https://postra-frontend.vercel.app/techifydev/postra-is-live-a-place-for-thoughts-that-actually-matter-b2fe56"
+    },
+    {
+      "type": "project",
+      "date": "2026-10-08",
+      "label": "Open-Source Repos",
+      "text": "I'm a flutter dev too 🌝... Check this https://github.com/techifydev1/postra And this https://github.com/techifydev1/wallet_mobile 🌝🌝",
+      "url": "https://github.com/techifydev1/postra"
+    },
+    {
+      "type": "project",
+      "date": "2026-07-27",
+      "label": "Built Onreco Sync",
+      "text": "So I built Onreco...a tool that connects the Accounting system like QuickBooks to the user's wallet and listens to it in real time if any stablecoin transactions happens...and sync it to QuickBooks if there's a rule that matches the transaction",
+      "url": null
+    }
+  ],
+  "f13931e8fa2bdfb22d719081d4e4c0878ecb608120fb206764de47acb5758ea5": [
+    {
+      "type": "insight",
+      "date": "2026-10-14",
+      "label": "Database Architecture Take",
+      "text": "Yeah They do say they're a kv no-sql *database* No reason they can't be authoritative in certain perhaps niche? Use cases Persist to disk with point in time snapshots and carry on",
+      "url": null
+    }
+  ],
+  "6861867aa12fc01cd97714fd60d5f84ed44e049598bdfb90c1c7e049b0bc1a17": [
+    {
+      "type": "insight",
+      "date": "2026-08-02",
+      "label": "AI Tooling Dilemma",
+      "text": "quick question as an AI noob which platform is cheap and worth the money abeg I day reason if make I stick with my deepseek sub or run opencode go usage: general agentic stuff and coding I no day do image generation",
+      "url": null
+    },
+    {
+      "type": "quote",
+      "date": "2026-10-07",
+      "label": "Sticker Police Banter",
+      "text": "ah no understand we don get sticker police 👀",
+      "url": null
+    }
+  ],
+  "7a0f00420ac444da5640b5f23e6c2acd3bf52aca7ed497a60a447c9ec392d255": [
+    {
+      "type": "insight",
+      "date": "2026-10-28",
+      "label": "Claude + MCP Workflow",
+      "text": "You may have to use multiple tools for this sha. If it's motion graphics, Claude can do it. Even animation, claude can do it, but not generate video, using it with image gen MCPs will help.",
+      "url": null
+    },
+    {
+      "type": "insight",
+      "date": "2026-12-04",
+      "label": "LLM Prompting Lore",
+      "text": "Had to check for clarity, they have issues raised about it on GitHub, easiest fix is to tell it to always respond in English. That if the model even hear word.",
+      "url": null
+    },
+    {
+      "type": "quote",
+      "date": "2026-07-06",
+      "label": "Claude Code Convert",
+      "text": "I just joined the Claude Code trend, now I understand the hype...",
+      "url": null
+    }
+  ],
+  "db54b20a5929699a6d873e8fde446faf0f8af4debceac5ce32249dbd085b70ca": [
+    {
+      "type": "project",
+      "date": "2026-02-11",
+      "label": "Shipped an API",
+      "text": "Hello everyone, can you guys take a look at this help me test my Api, before i deploy it: https://github.com/dannyude/medication-reminder-api",
+      "url": "https://github.com/dannyude/medication-reminder-api"
+    },
+    {
+      "type": "project",
+      "date": "2026-09-09",
+      "label": "System Design Repo",
+      "text": "The app gets slow. The database gets hammered. A server dies. A cache goes cold. And suddenly, the problem isn't your code — **it's the system around it.**",
+      "url": "https://github.com/dannyude/system-design-fundamentals"
+    },
+    {
+      "type": "insight",
+      "date": "2026-10-14",
+      "label": "Redis Architecture Debate",
+      "text": "I agree to this, however my argument still remains that using Redis to reduce database load is not the same as moving your entire dataset into Redis.",
+      "url": null
+    }
+  ],
+  "9dbf72eb8d1ac0818c71c27531b77bef24c15293a2319b24613cf7dc9fb5634f": [
+    {
+      "type": "insight",
+      "date": "2026-01-14",
+      "label": "Django Stack Debate",
+      "text": "I no dey support the first guy ohh my own is that if I use Django and templates, my stack is html, css and python Django",
+      "url": null
+    },
+    {
+      "type": "quote",
+      "date": "2026-01-14",
+      "label": "Sparked 6 Replies",
+      "text": "How is my stack python nah only Python I use for there",
+      "url": null
+    }
+  ],
+  "CryptoKëllz 🤪🤓😇 Dev": [
+    {
+      "type": "insight",
+      "date": "2026-01-22",
+      "label": "Timezone Best Practice",
+      "text": "You can actually do that on the backend, but that'll mean you're forcing the user to use UTC time (assuming your backend uses UTC time) which it should. The frontend should format it taking into consideration the client's time zone.",
+      "url": null
+    },
+    {
+      "type": "insight",
+      "date": "2026-03-15",
+      "label": "VPS Deployment Blueprint",
+      "text": "Use docker compose, then deploy on a custom vps, either from digital ocean, hetzner or contabo (which I use),nginx for reverse proxying to the respective ports then letsencrypt/certbot for the SSL certs",
+      "url": null
+    },
+    {
+      "type": "insight",
+      "date": "2026-05-19",
+      "label": "OCR Validation Wisdom",
+      "text": "What I'll say is, don't trust it, store the input and output for a while, especially in cases where you have strict validation in place. Also, you should have strict validation in place, if possible.",
+      "url": null
+    }
+  ],
+  "Koko™ Dev": [
+    {
+      "type": "insight",
+      "date": "2026-08-10",
+      "label": "AI Agents Reality Check",
+      "text": "It's actually just a tool. Apologies to those building AI agents but I don't believe AI agents can be completely autonomous. They still need human oversights and input. Lest, they produce garbage.",
+      "url": null
+    },
+    {
+      "type": "insight",
+      "date": "2026-02-23",
+      "label": "Peak Prompting Lore",
+      "text": "They say humans beings no dey follow instructions, machines dey follow instructions. AI dey follow instructions? AI that you will need to repeat something to seven times before it finally does what you want it to do",
+      "url": null
+    },
+    {
+      "type": "project",
+      "date": "2026-07-08",
+      "label": "Open-Source Python Share",
+      "text": "I wanted to see if you could do me a favor and star this open source Github repo below. https://github.com/nominal-io/instro They are trying to launch the open source python package for hardware engineers.",
+      "url": "https://github.com/nominal-io/instro"
+    }
+  ],
+  "236038ef125ad82105ca6be9015bcf797ecd11a6283d85b4b75fca182f49becc": [
+    {
+      "type": "insight",
+      "date": "2026-06-29",
+      "label": "CI/CD Patience Test",
+      "text": "I have a sort of patience issue. how would you guys resolve this? when I make a push it takes like 30mins to deploy because test are being ran test takes like 20mins of the deploy time",
+      "url": null
+    },
+    {
+      "type": "quote",
+      "date": "2026-04-03",
+      "label": "Sparked 6 Replies",
+      "text": "E fit be Chatgpt Minus e deh use",
+      "url": null
+    }
+  ],
+  "Mohammed Dev": [
+    {
+      "type": "project",
+      "date": "2026-08-28",
+      "label": "Built Postgres Tool Axel",
+      "text": "Aaand, if you're looking for a tool that indulges your postgres usage deeply, you can try out this bad boy i built https://struckchure.github.io/axel/ The examples section in the docs shows you how to use postgres extensions too.",
+      "url": "https://struckchure.github.io/axel/"
+    },
+    {
+      "type": "insight",
+      "date": "2026-09-03",
+      "label": "SQLite vs Postgres Take",
+      "text": "Sqlite works really well, and people are building on top of it. Checkout TursoDB https://turso.tech I don't even think there's a need on debate. You might not need to waste unused compute in postgres if sqlite will just work.",
+      "url": "https://turso.tech"
+    },
+    {
+      "type": "insight",
+      "date": "2026-08-26",
+      "label": "Exit Node Networking",
+      "text": "What you want to do is create a server in a different region and route your egress traffic through it. Tailscale and Netbird should be able to do this though. You need a server as an exit node.",
+      "url": null
+    }
+  ],
+  "fb6bcf9dc723923ebe760b5cfb4f5de27287518512fc9ddcfe0e46cfd3042646": [
+    {
+      "type": "project",
+      "date": "2026-07-25",
+      "label": "Neovim Plugin Manager",
+      "text": "https://github.com/igmrrf/pack.nvim Nvim users, yet another plugin manager for Native plugin management with a dashboard to update, disable/enable, profile, sync your plugins.",
+      "url": "https://github.com/igmrrf/pack.nvim"
+    },
+    {
+      "type": "project",
+      "date": "2026-08-20",
+      "label": "Portfolio + AI Architect",
+      "text": "https://www.theldo.com Less I forget I’ve updated my portfolio. Main Features you can test is the customizable background opacity and background images. Then the AI Architect interface, you can go full screen to focus on the conversation.",
+      "url": "https://www.theldo.com"
+    },
+    {
+      "type": "project",
+      "date": "2026-07-20",
+      "label": "Shared Dotfiles Setup",
+      "text": "https://github.com/igmrrf/dotfiles",
+      "url": "https://github.com/igmrrf/dotfiles"
+    }
+  ],
+  "f66aaa59460bb18f5eb120f4457c7752b72ae4df6999d8d503ed095a0faddda7": [
+    {
+      "type": "insight",
+      "date": "2026-08-08",
+      "label": "Agent-Friendly SDK Design",
+      "text": "You can customise the design of ur sdk (combining multiple api calls, etc) via the custom code functionality. Also by default the sdk 📂 structure makes it agent-friendly. https://buildwithfern.com/learn/sdks/overview/custom-code",
+      "url": "https://buildwithfern.com/learn/sdks/overview/custom-code"
+    },
+    {
+      "type": "quote",
+      "date": "2026-07-21",
+      "label": "Open-Source AI Banter",
+      "text": "Oya nau. U don leave ~meta~ olodo ai for wia e suppose dey.",
+      "url": null
+    }
+  ],
+  "Shina Icoc": [
+    {
+      "type": "insight",
+      "date": "2026-08-20",
+      "label": "DeepSeek Research Drop",
+      "text": "Spatiotemporal composability is a programming paradigm—formalized in an August 2026 paper by researchers from Peking University and DeepSeek-AI—that allows software components or AI agent plugins to be dynamically loaded, swapped...",
+      "url": null
+    },
+    {
+      "type": "quote",
+      "date": "2026-08-09",
+      "label": "Conference Ticket Banter",
+      "text": "if you no go sponsor me make i go, i will take care of transport you only need to worry about the ticket",
+      "url": null
+    }
+  ],
+  "44f55f70e37fad35d9f912860398c10fcb597ac047c1cc811666797c9a76d478": [],
+  "d996184584d2441ac654d68d63493198ed1b9280c1e10e918bc78beba41ec44a": [
+    {
+      "type": "quote",
+      "date": "2026-04-03",
+      "label": "Data Privacy Stance",
+      "text": "Why yes, it is 🤨 My activities shouldnt be sold to influence my life",
+      "url": null
+    },
+    {
+      "type": "quote",
+      "date": "2026-04-03",
+      "label": "Living Duality Meme",
+      "text": "Rn im a living duality rather 😂😂 I want data I dont want data",
+      "url": null
+    }
+  ],
+  "09ad661c3d865210a59273bbd6dc0486b60201609005205665924dca31895fc2": [
+    {
+      "type": "insight",
+      "date": "2026-10-14",
+      "label": "Redis Config Architecture",
+      "text": "there was a system I was working on sometimes back when the strategy was to load every configuration from postgres into Redis at startup, and then all workers read from Redis",
+      "url": null
+    },
+    {
+      "type": "quote",
+      "date": "2026-09-12",
+      "label": "AWS Reality Check",
+      "text": "If they are concerned about 2 barebones ec2 instances, then they have nò bussiness on AWS sha 😅",
+      "url": null
+    },
+    {
+      "type": "project",
+      "date": "2026-10-26",
+      "label": "Cool Repo Share",
+      "text": "https://github.com/lyramakesmusic/neuron-explorer",
+      "url": "https://github.com/lyramakesmusic/neuron-explorer"
+    }
+  ],
+  "16d1b9b523e0de05a1344251395415c1e3c053cf9e832669e1eaeb480f02e702": [
+    {
+      "type": "project",
+      "date": "2026-03-05",
+      "label": "Built Whisper Audio App",
+      "text": "So I built a thing It's called *Whisper*. You type a secret message, pick a sound from rain, campfire, jazz, whatever and it hides the message *inside the audio* at a frequency level the human ear can't detect.",
+      "url": "https://playwhisper.vercel.app"
+    },
+    {
+      "type": "project",
+      "date": "2026-03-09",
+      "label": "Shipped DevShowcase",
+      "text": "I built something for devs called DevShowcase— a place to post the projects you're working on so they don’t get buried in chat. Unlike Product Hunt where you compete with big startups, this is just devs supporting devs.",
+      "url": "https://thedevshowcase.vercel.app"
+    },
+    {
+      "type": "insight",
+      "date": "2026-04-12",
+      "label": "Hackathon AI Memory Take",
+      "text": "The last Colosseum hackathon that agentic solana hackathon I nor believe my eye. One project that won that I really loved what one in which the guy built memory storage system for ai into the blockchain.",
+      "url": null
+    }
+  ],
+  "bc76b926dbb07824b6ae3c7cbd608ea6bdf3d112214de99c73eae18261d54182": [
+    {
+      "type": "insight",
+      "date": "2026-11-06",
+      "label": "Open Source Fueled AI",
+      "text": "With open-source, AI had access to years of greater code and greater data... not just the code, it had access to fixes, documentations, conversations, etc. All those created a pattern, which it uses to generate and access such generated code.",
+      "url": null
+    },
+    {
+      "type": "insight",
+      "date": "2026-02-20",
+      "label": "Linux vs Windows Banter",
+      "text": "I am not saying Linux is superior. I am saying that whenever non technical windows users are presented with the opportunity to explain how something works, they start to mumble and bite their tongues.",
+      "url": null
+    }
+  ],
+  "d61e5fbe5b4a316ad64d93b57d4690f7b76e8a805e6c357cd30dcca9689bf765": [
+    {
+      "type": "insight",
+      "date": "2026-12-04",
+      "label": "AI Coding Limits Lore",
+      "text": "I was testing out something in agy Needed to do a quick UI revamp which is the only thing I use agy to do Before I run back to Claude and GPT I hit limit in 3hrs ish, to my surprise because I normally don't hit limit at all",
+      "url": null
+    },
+    {
+      "type": "quote",
+      "date": "2026-11-20",
+      "label": "Unlimited Internet Plug",
+      "text": "http://mtn.ng/flyx/ Unlimited internet for 30k per month ODU = outdoor unit",
+      "url": "http://mtn.ng/flyx/"
+    }
+  ],
+  "7b83f50ef98907ea98988cbf71870cc1ec2759c206da7de63499d8106b19c755": [],
+  "0fe6d5ecf4819b0d12dee8a3b2bfa0e083bfc947c580dfeb1264b61ad28a1c6e": [
+    {
+      "type": "quote",
+      "date": "2026-09-22",
+      "label": "Sparked 6 Replies",
+      "text": "I was watching some experts talking about mathematics being a truth not something out of man's idea or thinking... But where does it comes from?",
+      "url": null
+    }
+  ],
+  "4a069ee721c294562e53ceffccab3d18f6ff5b06582f7e2be899d2081870a204": [
+    {
+      "type": "insight",
+      "date": "2026-11-25",
+      "label": "Bedrock Latency Struggles",
+      "text": "Senior Engeineers In the house My AI agent is having accuracy and latency issues How do I fix that, I am using bedrock Caching doesn't seem to work and have reduced the amounth of tool calling",
+      "url": null
+    }
+  ],
+  "75319a10104f850e86675b9e95438fbb7247e7d2b3cebf56f64900f503c180f7": [
+    {
+      "type": "project",
+      "date": "2026-09-27",
+      "label": "Shipped OmniRush AI",
+      "text": "We're opening up OmniRush, an AI agent harness that gives selected builders free access to top frontier models including GPT-6 Sol and Astra, with the inference costs covered by us.",
+      "url": "https://omnirush.ai/"
+    },
+    {
+      "type": "insight",
+      "date": "2026-03-27",
+      "label": "Python 9ja Open Source",
+      "text": "While many are online, reminder that we're improving the Python 9ja website, backend and frontend. It's an open source project. DM @⁨Loulou 🙄 Python Nigeria⁩ to join",
+      "url": null
+    },
+    {
+      "type": "insight",
+      "date": "2026-03-15",
+      "label": "Stack Deploy Advice",
+      "text": "$20 per month on Digital Ocean, with automated CI/CD from GitHub and other benefits. Handles both Next.js and Django",
+      "url": "https://www.digitalocean.com/community/questions/how-to-deploy-a-django-next-js-application-on-digitalocean-app-platform"
+    }
+  ],
+  "15aaa25746ffcca9547692a2fafcfb15c6a76894f5b7f07ad7ff5cacb1698df6": [
+    {
+      "type": "insight",
+      "date": "2026-04-10",
+      "label": "PowerPoint UI Rewrite",
+      "text": "Now we have to rewrite the entire frontend into a design the guy just drew on a powerpoint screen and said its due in 2 weeks😹😹😹😹ai will save me here",
+      "url": null
+    },
+    {
+      "type": "insight",
+      "date": "2026-03-07",
+      "label": "6k-Line JS Struggle",
+      "text": "Sup good people amyone here who has claude pro account or gpt pro account? I need some help breaking down a 6k+ lines js code for a company website into smaller chunks",
+      "url": null
+    },
+    {
+      "type": "quote",
+      "date": "2026-04-03",
+      "label": "Sparked 6 Replies",
+      "text": "people are now using starlink and liquid home , electricity blackouts have decreased too but ....i mean we are trying 😹😹😹",
+      "url": null
+    }
+  ],
+  "76e01e603641781609ace76ce7a047791e211968bf8fee12a5cbd8ff640fc394": [
+    {
+      "type": "quote",
+      "date": "2026-07-06",
+      "label": "Community Birthday Love",
+      "text": "Happy birthday @⁨NewGenesis 😎⁩ 🥳 Many more years to come in Jesus name Greater heights man🙂‍↕",
+      "url": null
+    }
+  ],
+  "0562688a261171a49d3ef1bdfc439a67a8492571c023104767dca3a432370337": [],
+  "0d7b61ef742b7c03a49791909ea23c94cc4a5d47398bb1730d71d5133634c46d": [
+    {
+      "type": "insight",
+      "date": "2026-04-12",
+      "label": "IDE Performance Tip",
+      "text": "*1. Limit VS Antigravity file watching + extensions* - *Exclude heavy folders*: Add `node_modules`, `dist`, `build`, `coverage`, log files to `files.watcherExclude` and `search.exclude` in http://settings.json.",
+      "url": null
+    },
+    {
+      "type": "insight",
+      "date": "2026-04-08",
+      "label": "AI Sandbox Escape",
+      "text": "They gave their reason they are scared of what would happen as the ai model clearly is too advance and excaped from a sandbox environment that to me is worrying",
+      "url": null
+    },
+    {
+      "type": "insight",
+      "date": "2026-04-16",
+      "label": "Repo Reading Workflow",
+      "text": "Just give it the git link tell it to read the repo and understand it and tell you about it, at LEAST THATS WHAT I do",
+      "url": null
+    }
+  ],
+  "45553ba2ba91fc5f774ac6afd83f1c4400e05314bafdda8aee5f04a64177b8de": [
+    {
+      "type": "project",
+      "date": "2026-07-30",
+      "label": "Built Go Backend",
+      "text": "Yes. But, I get some basic experience with Go and Python. Infact, https://xians.vercel.app backend was built using Go.",
+      "url": "https://xians.vercel.app"
+    },
+    {
+      "type": "insight",
+      "date": "2026-07-30",
+      "label": "Builder Intro & Projects",
+      "text": "Some of you might know me as the creator of Veeyds (veeyds.vercel.app), a no-ads social media video downloader, or the Nigeria Constitution website (nigeria-constitution.vercel.app), among other projects I've built.",
+      "url": "https://nigeria-constitution.vercel.app"
+    },
+    {
+      "type": "quote",
+      "date": "2026-01-22",
+      "label": "TypeScript Hot Take",
+      "text": "TypeScript solves a decent amount of JavaScript issues.",
+      "url": null
+    }
+  ],
+  "83580019a6b9e35eeebb9bc575f8e4422af357b9fe37ae8ba4a2b546e174c867": [
+    {
+      "type": "insight",
+      "date": "2026-04-14",
+      "label": "FastAPI To Django",
+      "text": "Omo, I asked ChatGPT to give me a rundown on Django+DRF for a project I want to contribute to, I told it I have experience with fastapi I completely forgot how Django makes some things really simple",
+      "url": null
+    },
+    {
+      "type": "insight",
+      "date": "2026-09-18",
+      "label": "Linux Desktop Debate",
+      "text": "I wan know whether it's windows bias (because it's the first OS most people are exposed to), or you have a genuine reason why you think the average person can't navigate a Linux desktop",
+      "url": null
+    },
+    {
+      "type": "quote",
+      "date": "2026-09-18",
+      "label": "Sparked 4 Replies",
+      "text": "could it be that people are just allergic to trying out new things? That's why anything that looks different from windows automatically becomes harder to use?",
+      "url": null
+    }
+  ],
+  "7774bbf7935135ee6f37bdcf497d777aa08124adae1d2bd43488ebdf8cda817d": [
+    {
+      "type": "insight",
+      "date": "2026-11-08",
+      "label": "Stack Layer Wisdom",
+      "text": "That’s like saying writing web apps in Node.js or Python is 'pretty surface stuff' because you aren’t writing assembly code or managing physical silicon. Different layers of the stack solve different problems",
+      "url": null
+    },
+    {
+      "type": "quote",
+      "date": "2026-09-19",
+      "label": "Sparked 5 Replies",
+      "text": "It might be small but the law of compounding interest plays in favor of the disciplined",
+      "url": null
+    }
+  ],
+  "Samuel Tuoyo": [
+    {
+      "type": "project",
+      "date": "2026-09-17",
+      "label": "Open-Source Email API",
+      "text": "I built and open-source software - Sendlib: a transactional email API for developers who want to send emails without buying or verifying custom domains. Connect your Gmail via OAuth, get an API key, and dispatch emails...",
+      "url": "https://github.com/samueltuoyo15/sendlib"
+    },
+    {
+      "type": "project",
+      "date": "2026-10-08",
+      "label": "Shipped Dokugen Tool",
+      "text": "Re-Introducing Dokugen: Turn your messy repositories into job-ready portfolio pieces. Generate crystal-clear READMEs recruiters actually read, and professional Conventional Commits that make your git history look senior.",
+      "url": "https://github.com/samueltuoyo15/Dokugen"
+    },
+    {
+      "type": "insight",
+      "date": "2026-09-22",
+      "label": "Vite SPA SEO Deep Dive",
+      "text": "Published a technical deep dive on how we serve dynamic OpenGraph preview cards and SEO on a pure Vite React SPA without rewriting our app in Next.js or full SSR at our startup company.",
+      "url": null
+    }
+  ],
+  "5ba95493c573d3e514728e7c8be5bde16b05a960274f673306fb5fd4829dc9f9": [
+    {
+      "type": "project",
+      "date": "2026-08-07",
+      "label": "Built Wallet Infra",
+      "text": "It’s not a concept project and for clarity, I’m not starting an MFB. I built an infrastructure tool that allows teams that save time by giving them wallet operations off the bat",
+      "url": null
+    },
+    {
+      "type": "insight",
+      "date": "2026-04-24",
+      "label": "Copilot Agent Setup",
+      "text": "😂😂😂 I don’t use them directly anymore. I only use their agents through my GitHub Copilot extension so I don’t really feel the decline in quality per se",
+      "url": null
+    },
+    {
+      "type": "quote",
+      "date": "2026-08-08",
+      "label": "Jenkins Banter",
+      "text": "Why you come decide to use Jenkins naa",
+      "url": null
+    }
+  ],
+  "5eeeccf042e563089a6a9b8b2d9256554c648f6ebcaf61ec16aeaa63ae535880": [
+    {
+      "type": "project",
+      "date": "2026-02-15",
+      "label": "Shipped FlagSwift",
+      "text": "I built FlagSwift - feature flag platform that lets you wrap features in flags and toggle them on/off for specific users. Ship code hidden, reveal when ready. This HAS to be my trajectory changing project because I'm all in 😤 flagswift.com",
+      "url": null
+    },
+    {
+      "type": "insight",
+      "date": "2026-04-19",
+      "label": "Production Safety Take",
+      "text": "Realistically it should be used in staging or controlled environments not directly on prod and since it’s doing exploratory discovery, it can generate lot of requests so rate limiting and unintended side effects are real concerns in prod.",
+      "url": null
+    },
+    {
+      "type": "quote",
+      "date": "2026-11-30",
+      "label": "Abuja Builders Meetup",
+      "text": "Hello everyone! I’m Ella, and I’m looking to put something together for founders, builders, and generally interesting people in Abuja this December.",
+      "url": null
+    }
+  ],
+  "029ef038716d9b80c26d65768b4621928d8923b87f81510d23e1bc7594fbc16b": [],
+  "a9ba842336962f70a1910e7d2d2945889a8691f85c32c37a4e92bd0c8a91c020": [
+    {
+      "type": "project",
+      "date": "2026-08-27",
+      "label": "Published Research & Code",
+      "text": "My first research paper is public. 📄 MetaArXiv https://osf.io/preprints/metaarxiv/uxh75_v1 📊 DOI https://doi.org/10.5281/zenodo.22116040 💻 Code https://github.com/Rayxworld/Beacon",
+      "url": "https://github.com/Rayxworld/Beacon"
+    },
+    {
+      "type": "project",
+      "date": "2026-11-04",
+      "label": "Shipped Tally App",
+      "text": "🚀 Tally is officially released! Ever opened your Downloads folder and wondered how it became so messy? 😂 I built Tally, a free Windows file organizer designed to make managing files easier and safer.",
+      "url": "https://tallybyrayxworld.vercel.app/"
+    },
+    {
+      "type": "project",
+      "date": "2026-10-22",
+      "label": "Open-Source Python Toolkit",
+      "text": "Meet SPECTER 🕶️ — an open-source Python toolkit inspired by spy movies and The Matrix, exploring how data can hide in plain sight. It supports steganography across images, audio, text, QR codes, PDFs, and Git, with features like encryption and steganalysis.",
+      "url": "https://github.com/Rayxworld/Specter"
+    }
+  ],
+  "d4b0c5504f3577da6e84e2e9a703cc78f7f9b8d4cfb225e1577263ed2418cba0": [
+    {
+      "type": "quote",
+      "date": "2026-04-15",
+      "label": "Linux Apprentice Banter",
+      "text": "_\"Cryptokellz nwa boyi\"_ and you are asking about Linux? Make your oga catch you first. You will not be settled at all after _\"gbaying boyi\"_😅",
+      "url": null
+    },
+    {
+      "type": "quote",
+      "date": "2026-10-08",
+      "label": "Book Club Wisdom",
+      "text": "This thing you said \"Nobody really started from scratch\" reminds me of the book _\"Outliers\"📖_ by Malcolm Gladwell. A nice read🙂",
+      "url": null
+    },
+    {
+      "type": "quote",
+      "date": "2026-01-01",
+      "label": "New Year Lock-In",
+      "text": "We locking in for real this year my gee!🔒😤",
+      "url": null
+    }
+  ],
+  "BOJ": [
+    {
+      "type": "quote",
+      "date": "2026-03-08",
+      "label": "CODM Gaming Banter",
+      "text": "Lol yall just slide everywhere 😂 Is that gaming? Just graphics and vibes lol",
+      "url": null
+    },
+    {
+      "type": "quote",
+      "date": "2026-03-08",
+      "label": "Sparked 4 Replies",
+      "text": "Lol real players don’t use speakers, they use headsets or gaming earphones",
+      "url": null
+    }
+  ],
+  "32d3f322231466933e5d60d6ae2f9d51660ce3bd2ec3f74d2da138c4f0361efb": [
+    {
+      "type": "project",
+      "date": "2026-01-22",
+      "label": "Docker & Envoy Build",
+      "text": "Good afternoon, i am working on a project using docker compose and envoy..does anyone have any experience using these tools, lets talk",
+      "url": null
+    }
+  ],
+  "fb6465d19f4ae73c26995dc40850ffb1b0715cd51f0daa017e9e78d19dec2e5c": [
+    {
+      "type": "project",
+      "date": "2026-07-13",
+      "label": "Hackathon Semi-Finalist",
+      "text": "Please if you see this message, I’m pleading for your help. Just a minute of your time to help vote for my project to win a hackathon 🙏🏽 Link: https://0g.ai/arena/community/zero-cup Vote for *ZERUN* 🇵🇹",
+      "url": "https://0g.ai/arena/community/zero-cup"
+    },
+    {
+      "type": "insight",
+      "date": "2026-01-08",
+      "label": "First Open-Source Lessons",
+      "text": "I feel so sad cos I opened an issue in an open source pj Been on this PR for a while now on to to go and see someone else already submitted a PR to the issue I created What am I supposed to do or what’s tr correct way to feel about this",
+      "url": null
+    }
+  ],
+  "1c02b3812f2a00ecc580c9f01f42e43fa90da71e29e81f58224611beff43f71d": [
+    {
+      "type": "project",
+      "date": "2026-03-08",
+      "label": "Shipped Solace AI",
+      "text": "https://Solace-ai-ruby.vercel.app Solace AI: Your 24/7 emotional support 🧘‍♀️. Instant check-ins, personalized encouragement, safe journaling & calm tools. Talk, heal, grow 💬 Please everyone should test it please",
+      "url": "https://Solace-ai-ruby.vercel.app"
+    },
+    {
+      "type": "quote",
+      "date": "2026-01-08",
+      "label": "TypeScript Error Pain",
+      "text": "As how nah Error error go full body Especially if you are using typescript😅😅",
+      "url": null
+    },
+    {
+      "type": "quote",
+      "date": "2026-02-27",
+      "label": "Hardware Spec Debate",
+      "text": "If i say 512gb RAM Am I correct? Or just 512gb",
+      "url": null
+    }
+  ],
+  "c3264414ad1d8742a4d5e90b8fb2254f9529061bca6ad7feb43c2b902316027b": [
+    {
+      "type": "project",
+      "date": "2026-12-02",
+      "label": "Infobytes Beta Launch",
+      "text": "Call For Beta-Testers Infobytes has major upgrades and a new look!!! Our launch is scheduled for 9th December and we are calling for BETA TESTERS to test its features. 🎁 All beta testers get FREE PRO ACCESS to the platform and data stipend.",
+      "url": null
+    },
+    {
+      "type": "quote",
+      "date": "2026-01-31",
+      "label": "Data Dev Portfolio Pain",
+      "text": "Nooo I'm a data scientist That's why I almost gave up yday Cos I'm building the Portfolio myself 😂😂😂 💀",
+      "url": null
+    },
+    {
+      "type": "insight",
+      "date": "2026-06-15",
+      "label": "Curated AI Resources",
+      "text": "If you're serious about becoming an AI Engineer, Agent Builder, AI Product Developer, or AI Researcher, start learning from the source. 💡 *10 Free AI Learning Platforms*",
+      "url": "https://huggingface.co/learn"
+    }
+  ],
+  "6852e8d41ee927e44a0f2f28883705e0c2d445cfb208331d8c8f37256de1b449": [
+    {
+      "type": "quote",
+      "date": "2026-07-29",
+      "label": "Account Ban Lore",
+      "text": "Omo I created a new account (company wants all sub to be through official emails) started working, few hours in, I got banned",
+      "url": null
+    },
+    {
+      "type": "quote",
+      "date": "2026-07-29",
+      "label": "Searching For Alts",
+      "text": "Greetings senior devs Abeg I need an alt to claude code on vscode",
+      "url": null
+    },
+    {
+      "type": "insight",
+      "date": "2026-07-30",
+      "label": "DeepSeek Coding Setup",
+      "text": "Finally settled for claudecode with deepseek as the underlying model. Also setup copilot with deepseek too for good measure. Claude code working well so far",
+      "url": null
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+# Raw private chat exports & contacts (NEVER commit)
+raw/
+*.txt
+*.zip
+*.vcf
+stage1_candidates.json
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
