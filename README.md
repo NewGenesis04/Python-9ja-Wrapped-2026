@@ -8,7 +8,7 @@ This repository contains the privacy-safe, precomputed static JSON bundle (`dist
 ## Repository Layout
 
 ```text
-├── DATA_SCHEMA_FOR_LOULOU.md   # Frontend contract, lookup hashing & edge cases
+├── DATA_SCHEMA.md   # Frontend contract, lookup hashing & edge cases
 ├── dist_data/                  # Ready-to-serve static JSON bundle
 │   ├── global.json             # Community stats, lore, Hall of Fame, Top 10
 │   └── members/<sha256>.json   # Per-member personal Wrapped stories (446 files)
@@ -35,4 +35,4 @@ Place the filtered 2026 WhatsApp export at `raw/python_9ja_chat_2026.txt` and ru
 python3 scripts/build_wrapped_data.py
 ```
 
-See [`DATA_SCHEMA_FOR_LOULOU.md`](./DATA_SCHEMA_FOR_LOULOU.md) for the complete frontend integration guide.
+See [`DATA_SCHEMA.md`](./DATA_SCHEMA.md) for the complete frontend integration guide.
